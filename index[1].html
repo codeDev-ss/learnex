@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Learnex.io | Your personal learning path generator</title>
+  <meta name="description" content="Pick any topic and get a step-by-step path from beginner to advanced with videos, quizzes, exercises and hands-on projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#/"><span class="logo">L</span><span>Learnex<em>.io</em></span></a>
+      <div class="nav-links">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/subjects" data-nav="subjects">Subjects</a>
+        <a href="#/progress" data-nav="progress">My progress</a>
+        <button id="theme" class="icon-btn" aria-label="Toggle light and dark theme">☀️</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div>Learnex.io · Learn anything, step by step.</div>
+    <div class="muted">Your progress is saved privately in your own browser. Video links open YouTube searches for the exact lesson.</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="data-math.js"></script>
+  <script src="data-cs.js"></script>
+  <script src="data-science.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
